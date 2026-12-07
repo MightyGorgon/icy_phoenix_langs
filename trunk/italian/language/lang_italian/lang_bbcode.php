@@ -71,5 +71,3 @@ $faq[] = array("--", "Altro");
 $faq[] = array("Posso aggiungere i miei tag personali?", "No, non direttamente tramite il pannello di amministrazione. Se conosci il PHP puoi provare a modificare il file <b>includes/bbcode.php</b> per aggiungere altri tags.");
 
 // This ends the BBCode guide entries
-
-?>

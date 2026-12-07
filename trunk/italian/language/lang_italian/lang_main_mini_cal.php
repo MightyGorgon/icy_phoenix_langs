@@ -74,4 +74,3 @@ $lang['mini_cal']['long_month'][9] = 'Settembre';
 $lang['mini_cal']['long_month'][10] = 'Ottobre';
 $lang['mini_cal']['long_month'][11] = 'Novembre';
 $lang['mini_cal']['long_month'][12] = 'Dicembre';
-?>

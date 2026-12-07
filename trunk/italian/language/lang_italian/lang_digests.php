@@ -125,5 +125,3 @@ $lang = array_merge($lang, array(
 	'digest_version_text' => 'Versione',
 	)
 );
-
-?>

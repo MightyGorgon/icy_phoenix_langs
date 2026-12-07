@@ -15,5 +15,3 @@ if (!defined('IN_ICYPHOENIX'))
 
 $lang['PLUGIN_DONATIONS'] = 'Donations';
 $lang['PLUGIN_DONATIONS_EXPLAIN'] = 'Donations system';
-
-?>

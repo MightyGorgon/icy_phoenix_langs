@@ -13,4 +13,3 @@ if (!defined('IN_ICYPHOENIX'))
 }
 $lang['PLUGIN_ALBUM'] = 'Album';
 $lang['PLUGIN_ALBUM_EXPLAIN'] = 'Complete Album system';
-?>

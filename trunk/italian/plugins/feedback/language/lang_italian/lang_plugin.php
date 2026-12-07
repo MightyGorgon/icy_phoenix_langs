@@ -40,4 +40,3 @@ $lang['FEEDBACK_RECEIVED'] = 'Feedback';
 // Feedback - END
 
 //$lang[''] = '';
-?>

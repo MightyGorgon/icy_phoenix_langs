@@ -656,5 +656,3 @@ $lang = array_merge($lang, array(
 	'DB_LOG_ALL' => 'Si con rapporti errori',
 	)
 );
-
-?>

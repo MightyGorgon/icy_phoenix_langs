@@ -297,5 +297,3 @@ $lang = array_merge($lang, array(
 	'ctracker_rec_pab' => 'Non  &egrave; possibile effettuare il ripristino in assenza di un backup completato correttamente!',
 	)
 );
-
-?>

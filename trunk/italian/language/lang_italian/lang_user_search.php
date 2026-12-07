@@ -115,5 +115,3 @@ $lang = array_merge($lang, array(
 	'Day' => 'Giorno',
 	)
 );
-
-?>

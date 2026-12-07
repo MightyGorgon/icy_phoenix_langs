@@ -246,5 +246,3 @@ $lang = array_merge($lang, array(
 	'Click_return_not_validated' => 'Clicca %sQUI%s per ritornare alla pagina precedente',
 	)
 );
-
-?>

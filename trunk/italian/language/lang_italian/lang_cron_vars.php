@@ -31,5 +31,3 @@ $lang = array_merge($lang, array(
 	'BIRTHDAY_GREETING_EMAIL_CONTENT' => 'Noi di %s ti auguriamo Buon Compleanno.', //%s is substituted with the users age
 	)
 );
-
-?>

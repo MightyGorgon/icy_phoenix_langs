@@ -15,5 +15,3 @@ if (!defined('IN_ICYPHOENIX'))
 
 $lang['PLUGIN_SUDOKU'] = 'Sudoku';
 $lang['PLUGIN_SUDOKU_EXPLAIN'] = 'Sudoku Game';
-
-?>

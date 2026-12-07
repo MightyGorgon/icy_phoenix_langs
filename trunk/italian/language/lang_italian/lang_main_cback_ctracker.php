@@ -134,5 +134,3 @@ $lang = array_merge($lang, array(
 	'ctracker_dbg_mode' => '<b>CrackerTracker in modalit&agrave; DEBUG. Questa opzione non dovrebbe restare attivata in maniera permanente.<br />Per favore, scegli di tornare alla modalit&agrave; il pi&ugrave; presto possibile.<br /><br /><u>Questo messaggio non pu&ograve; essere eliminato!</u></b>',
 	)
 );
-
-?>

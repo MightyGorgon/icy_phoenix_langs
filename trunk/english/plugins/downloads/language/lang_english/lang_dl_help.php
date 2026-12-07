@@ -140,5 +140,3 @@ $lang = array_merge($lang, array(
 	'HELP_Dl_user_download_limit' => 'Specify the maximum number of downloads allowed per month for each user. This limit has to be enabled with the switch called "Limit number of downloads per month". This limit doesn\'t apply to administrators and moderators.',
 	)
 );
-
-?>

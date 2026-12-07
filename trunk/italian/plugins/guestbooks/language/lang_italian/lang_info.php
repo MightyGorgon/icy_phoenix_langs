@@ -15,5 +15,3 @@ if (!defined('IN_ICYPHOENIX'))
 
 $lang['PLUGIN_GUESTBOOKS'] = 'Guestbooks';
 $lang['PLUGIN_GUESTBOOKS_EXPLAIN'] = 'Guestbooks utenti';
-
-?>

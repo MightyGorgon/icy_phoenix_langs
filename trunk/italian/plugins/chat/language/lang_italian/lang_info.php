@@ -15,5 +15,3 @@ if (!defined('IN_ICYPHOENIX'))
 
 $lang['PLUGIN_CHAT'] = 'Chat';
 $lang['PLUGIN_CHAT_EXPLAIN'] = 'Ajax Chat';
-
-?>

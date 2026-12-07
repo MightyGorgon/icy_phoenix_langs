@@ -315,5 +315,3 @@ $lang = array_merge($lang, array(
 	'Fileadded_not_validated' => 'Nuovo file inserito. Prima che questo sia reso visibile un moderatore o un admin deve approvare il file stesso.',
 	)
 );
-
-?>

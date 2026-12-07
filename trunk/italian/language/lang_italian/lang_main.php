@@ -2844,5 +2844,3 @@ $lang['month_long'] = array($lang['datetime']['January'], $lang['datetime']['Feb
 //====================================================
 // Non inserire niente sotto questa riga, per favore.
 //====================================================
-
-?>

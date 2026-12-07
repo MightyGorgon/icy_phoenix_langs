@@ -15,5 +15,3 @@ if (!defined('IN_ICYPHOENIX'))
 
 $lang['PLUGIN_FEEDBACK'] = 'Feedback';
 $lang['PLUGIN_FEEDBACK_EXPLAIN'] = 'Sistema gestione feedback';
-
-?>

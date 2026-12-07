@@ -392,5 +392,3 @@ $lang['quick_jump'] = 'Vai';
 //added by Bicet
 $lang['Categories'] = 'Categorie';
 $lang['Subcategory'] = 'SottoCategoria';
-
-?>

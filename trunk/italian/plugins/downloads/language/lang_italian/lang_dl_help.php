@@ -128,5 +128,3 @@ $lang['HELP_Dl_mod_warning'] = 'Avvisi importanti relativi all\'installazione di
 
 $lang['HELP_Dl_user_download_limit_flag'] = 'Questa opzione consente di impostare un limite massimo di downloads mensili per ciascun utente. Ad esempio se attivi questo limite e lo imposti a 30, ogni utente potr&agrave; scaricare al massimo 30 files per mese. Il limite non viene applicato ad amministratori e moderatori.';
 $lang['HELP_Dl_user_download_limit'] = 'Imposta in questo campo il numero massimo di downloads mensili consentito a ciascun utente. Questo limite deve essere attivato per poter funzionare ("Abilita controllo numero di downloads mensili"). Il limite non viene applicato ad amministratori e moderatori.';
-
-?>

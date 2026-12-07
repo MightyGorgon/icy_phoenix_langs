@@ -124,5 +124,3 @@ $lang = array_merge($lang, array(
 	'VERSION_SELECT_EXPLAIN' => 'Non cambiare l\'impostazione “Ignora” a meno che tu non sappia cosa stai facendo o ti sia stato richiesto espressamente.',
 	)
 );
-
-?>

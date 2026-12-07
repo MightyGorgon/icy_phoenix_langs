@@ -542,5 +542,3 @@ $lang['Dl_bug_report_email_status'] = 'This message is for the new status:
 --------------------
 %s
 --------------------';
-
-?>

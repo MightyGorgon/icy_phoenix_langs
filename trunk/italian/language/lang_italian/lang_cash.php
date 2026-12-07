@@ -345,5 +345,3 @@ $lang['Has_removed'] = '[*]Rimossi: [b]%s[/b]' . "\n";
 $lang['Has_set'] = '[*]Impostato a: [b]%s[/b]' . "\n";
 
 // That's all folks!
-
-?>

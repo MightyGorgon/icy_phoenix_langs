@@ -15,5 +15,3 @@ if (!defined('IN_ICYPHOENIX'))
 
 $lang['PLUGIN_KB'] = 'Knowledge Base';
 $lang['PLUGIN_KB_EXPLAIN'] = 'Knowledge Base';
-
-?>

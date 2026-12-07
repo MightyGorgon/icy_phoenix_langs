@@ -103,5 +103,3 @@ $lang = array_merge($lang, array(
 	'News_index_file_explain' => 'Il nome del file indice del news p.e. news_index.php.',
 	)
 );
-
-?>

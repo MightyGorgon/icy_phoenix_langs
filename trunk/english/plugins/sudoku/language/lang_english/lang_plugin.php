@@ -84,5 +84,3 @@ $lang = array_merge($lang, array(
 	'sudoku_rest_game_success' => 'Sudoku Game is now reset.',
 	)
 );
-
-?>

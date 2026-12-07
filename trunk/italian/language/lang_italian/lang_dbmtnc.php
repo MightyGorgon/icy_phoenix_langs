@@ -548,5 +548,3 @@ $mtnc[] = array('unlock_db',
 	'Usa questa funzione nel caso si sia verificato un errore in una delle precedenti operazioni e la board risultasse ancora disabilitata.',
 	'',
 	3);
-
-?>

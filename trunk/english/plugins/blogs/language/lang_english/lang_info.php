@@ -15,5 +15,3 @@ if (!defined('IN_ICYPHOENIX'))
 
 $lang['PLUGIN_BLOGS'] = 'Blogs';
 $lang['PLUGIN_BLOGS_EXPLAIN'] = 'Blogs system for users';
-
-?>

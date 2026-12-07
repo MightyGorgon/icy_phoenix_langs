@@ -76,5 +76,3 @@ $lang = array_merge($lang, array(
 	'sudoku_rest_game_success' => 'Il gioco &egrave; stato totalmente azzerato.',
 	)
 );
-
-?>

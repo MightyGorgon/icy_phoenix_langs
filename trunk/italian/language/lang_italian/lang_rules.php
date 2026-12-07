@@ -171,5 +171,3 @@ Links esterni a questo sito non applicano necessariamente la stessa norma sulla 
 <b>Newsletter</b><br />
 Gli amministratori di questo sito possono inviare di tanto in tanto delle email informative riguardo iniziative particolari o contenuti periodici. Nel caso non vogliate ricevere queste informazioni, potete disabilitare la ricezione di email direttamente nel vostro profilo.<br /><br clear="all" /><br /></li>
 </ul>');
-
-?>

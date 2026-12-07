@@ -99,5 +99,3 @@ $lang = array_merge($lang, array(
 	'BBUS_Setting_SpecialGrp_Explain' => 'Indica a quale gruppo speciale &egrave; permesso di vedere le Statistiche.  <i>Nota</i>: Queste impostazioni avreanno effetto se il \'Gruppo Speciale\' &egrave; abilitato nel Livello di Visione.',
 	)
 );
-
-?>

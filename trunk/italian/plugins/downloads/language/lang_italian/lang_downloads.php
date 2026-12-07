@@ -571,5 +571,3 @@ $lang['Dl_filter_bt_assign'] = 'Mostra i bug a me assegnati';
 
 $lang['Dl_user_download_limit_flag'] = 'Abilita controllo numero di downloads mensili';
 $lang['Dl_user_download_limit'] = 'Numero massimo downloads mensili';
-
-?>

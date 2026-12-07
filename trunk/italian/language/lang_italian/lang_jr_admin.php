@@ -93,5 +93,3 @@ $lang = array_merge($lang, array(
 	'DESC_Image' => 'images/sort_desc.png',
 	)
 );
-
-?>

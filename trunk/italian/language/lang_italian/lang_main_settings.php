@@ -93,5 +93,3 @@ $lang['TRANSLATION'] = 'Traduzione Italiana verificata da <a href="http://www.lu
 */
 $lang['TRANSLATION_INFO'] = '';
 $lang['TRANSLATION'] = '';
-
-?>

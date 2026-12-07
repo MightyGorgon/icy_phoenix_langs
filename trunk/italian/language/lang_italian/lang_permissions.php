@@ -172,5 +172,3 @@ $lang = array_merge($lang, array(
 	'acl_u_html' => array('lang' => 'Pu&ograve; inserire codice HTML nei messaggi', 'cat' => 'post'),
 	)
 );
-
-?>

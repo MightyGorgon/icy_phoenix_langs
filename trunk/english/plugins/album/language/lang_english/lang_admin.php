@@ -276,4 +276,3 @@ $lang = array_merge($lang, array(
 	'image_quality' => 'Image quality',
 	)
 );
-?>

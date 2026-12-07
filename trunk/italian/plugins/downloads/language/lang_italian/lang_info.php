@@ -15,5 +15,3 @@ if (!defined('IN_ICYPHOENIX'))
 
 $lang['PLUGIN_DOWNLOADS'] = 'Downloads';
 $lang['PLUGIN_DOWNLOADS_EXPLAIN'] = 'Downloads versione alternativa';
-
-?>

@@ -66,5 +66,3 @@ $lang = array_merge($lang, array(
 	'Remember_Me' => 'Login Automatico',
 	)
 );
-
-?>

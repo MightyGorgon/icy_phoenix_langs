@@ -46,5 +46,3 @@ $lang['UCP_PF_2_Team_Juve'] = 'Juventus';
 $lang['UCP_PF_2_Team_Milan'] = 'Milan';
 $lang['UCP_PF_2_Team_Altro'] = 'Altro';
 */
-
-?>

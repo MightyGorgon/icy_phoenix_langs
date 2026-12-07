@@ -68,5 +68,3 @@ $lang = array_merge($lang, array(
 	'NO_BOT_GROUP' => 'Impossibile trovare gruppo bot speciale.',
 	)
 );
-
-?>

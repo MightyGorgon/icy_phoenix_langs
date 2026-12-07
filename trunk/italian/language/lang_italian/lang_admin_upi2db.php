@@ -59,5 +59,3 @@ $lang = array_merge($lang, array(
 	'max_mark_posts_explain' => 'Numero di messaggi che ciascun utente pu&ograve; contrassegnare come non letti.',
 	)
 );
-
-?>

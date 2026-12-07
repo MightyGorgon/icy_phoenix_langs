@@ -356,5 +356,3 @@ $randomquote = array(
 	'Colmo per un genovese: usare la carta igienica da un solo lato.',
 	'Colmo della velocit&agrave,: Cangrande della Scala inseguito da Castruccio dei Castracani.',
 );
-
-?>

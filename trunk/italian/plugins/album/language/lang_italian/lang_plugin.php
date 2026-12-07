@@ -353,5 +353,3 @@ $lang = array_merge($lang, array(
 	'Pic_RSS' => 'RSS Feed 2.0',
 	)
 );
-
-?>

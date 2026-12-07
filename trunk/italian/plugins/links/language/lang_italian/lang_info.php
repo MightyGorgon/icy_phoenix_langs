@@ -15,5 +15,3 @@ if (!defined('IN_ICYPHOENIX'))
 
 $lang['PLUGIN_LINKS'] = 'Links';
 $lang['PLUGIN_LINKS_EXPLAIN'] = 'Gestione Links che offre agli utenti la possibilit&agrave; di aggiungere links.';
-
-?>
